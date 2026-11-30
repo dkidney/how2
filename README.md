@@ -6,12 +6,15 @@ How to do things.
 
 ### python
 
-* [pandas display options](py/pandas/options.py)
+* pandas
+  * [display options](py/pandas/options.py)
+  * [itertuples](py/pandas/itertuples.ipynb)
 
 ### git
 
 * [create a new branch](cli/git.md#create-a-new-branch)
-* [undo an unpushed commit](cli/git.md#undo-an-unpushed-commit)
+* [create a new tag](cli/git.md#create-a-new-branch)
+* [undo an unpushed commit](cli/git.md#git-tag)
 
 ### r
 
