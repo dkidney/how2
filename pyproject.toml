@@ -1,0 +1,26 @@
+[project]
+name = "how2"
+version = "0.1.0"
+requires-python = ">=3.12.13"
+authors = [
+    { name = "Your name" }
+]
+description = "Short description of what the repo does and why it exists."
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.3",
+    "pandas>=3.0.6",
+    "scikit-learn>=1.9.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = false
